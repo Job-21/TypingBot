@@ -1,0 +1,14 @@
+{
+  "activation_shortcut": "ctrl+alt+t",
+  "pause_shortcut": "f9",
+  "stop_shortcut": "esc",
+  "target_duration": 30.0,
+  "humanization": "medium",
+  "countdown": 3,
+  "triple_click": false,
+  "triple_click_interval": 0.8,
+  "start_minimized": false,
+  "sound_notifications": true,
+  "window_width": 1100,
+  "window_height": 760
+}
